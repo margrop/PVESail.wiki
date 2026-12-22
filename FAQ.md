@@ -1,13 +1,13 @@
 # 常见问题与排查（FAQ）
 
-[手册首页](Home.md) · [完整功能图解](Guide.md) · [命令行参考](CLI.md) · [故障恢复](Recovery.md)
+[手册首页](Home) · [完整功能图解](Guide) · [命令行参考](CLI) · [故障恢复](Recovery)
 
 ---
 
 ### Q1：PVESail 支持哪些系统和 CPU 架构？
 支持 **Proxmox VE 9.x（Debian 13 `trixie`）** 的 **`amd64`** 与 **`arm64`** 宿主机：
 - **`amd64`**：完整支持全部功能；
-- **`arm64`**：需 **PVE 9.2+**（主要面向 NVIDIA Grace 等 UEFI ARMv9 平台）；换源时自动跳过 Ceph 源，IOMMU 写入 `iommu.passthrough=1`，LXC 自动匹配 `arm64` 模板；Intel 核显 VFIO/SR-IOV/固件、VM GPU 分配向导及 AMD P-State 仅支持 `amd64`。详见[架构支持矩阵](Architecture-and-Files.md#1-amd64-与-arm64pve-92功能支持矩阵)。
+- **`arm64`**：需 **PVE 9.2+**（主要面向 NVIDIA Grace 等 UEFI ARMv9 平台）；换源时自动跳过 Ceph 源，IOMMU 写入 `iommu.passthrough=1`，LXC 自动匹配 `arm64` 模板；Intel 核显 VFIO/SR-IOV/固件、VM GPU 分配向导及 AMD P-State 仅支持 `amd64`。详见[架构支持矩阵](Architecture-and-Files#1-amd64-与-arm64pve-92功能支持矩阵)。
 - 不支持 Proxmox VE 8.x 及更早版本。
 
 ### Q2：为什么直接运行 `pvesail` 还没选菜单就提示修改了文件？
@@ -15,10 +15,10 @@
 1. 修复 `/etc/apt/sources.list.d/*.sources` 中误写为 `Component:` 的畸形 Deb822 字段；
 2. 初始化 `/var/lib/pvesail` 状态目录。
 
-若仅需只读查看节点状态，请使用[命令行诊断入口](CLI.md)（如 `pvesail --diagnose-cpu`、`pvesail --diagnose-overview`、`pvesail --diagnose-network`、`pvesail --diagnose-lxc`）。
+若仅需只读查看节点状态，请使用[命令行诊断入口](CLI)（如 `pvesail --diagnose-cpu`、`pvesail --diagnose-overview`、`pvesail --diagnose-network`、`pvesail --diagnose-lxc`）。
 
 ### Q3：之前装过 PVE Assist，能直接覆盖安装 PVESail 吗？
-不建议直接叠加。PVESail 使用独立的 `/var/lib/pvesail` 与 `pvesail-*` 服务，不会自动迁移 `/var/lib/pve-assist`，但两套工具会修改相同的 PVE Web 文件与启动配置。请先备份节点、用原工具还原原版界面并停用旧服务，再安装 PVESail（详见[安装与更新](Installation.md)）。
+不建议直接叠加。PVESail 使用独立的 `/var/lib/pvesail` 与 `pvesail-*` 服务，不会自动迁移 `/var/lib/pve-assist`，但两套工具会修改相同的 PVE Web 文件与启动配置。请先备份节点、用原工具还原原版界面并停用旧服务，再安装 PVESail（详见[安装与更新](Installation)）。
 
 ### Q4：PVE 系统升级后，概要页增强或去订阅提示失效了怎么办？
 `pve-manager` 或 `proxmox-widget-toolkit` 升级后会覆盖原文件，属正常现象。建议步骤：
@@ -45,7 +45,7 @@ PVESail 出于硬件安全考虑，**只读取内核标准 `hwmon` 和 `IPMI` �
 - **Intel SR-IOV（`4 → 1 → 3`）**：保留宿主机 PF，切分 `1–7` 个 VF 分配给多台 VM，但依赖对应代际 Intel 核显、BIOS SR-IOV 支持及匹配内核版本的 `i915-sriov-dkms`。先用 **4 → 1 → 2** 确认硬件与内核状态，看到 `NOT READY` 即停止分配 VF。
 
 ### Q9：菜单 `8`（合并 `local-lvm`）为什么在单节点上也提示失败？
-除了正常的集群/引用/非空薄池拦截外，v0.1.0 在实机测试中已确认存在两处解析限制（详见[存储文档](Storage.md#8-合并-local-lvm-到-local)）：
+除了正常的集群/引用/非空薄池拦截外，v0.1.0 在实机测试中已确认存在两处解析限制（详见[存储文档](Storage#8-合并-local-lvm-到-local)）：
 - `pvesh get /cluster/status --output-format json` 返回顶层 JSON 数组时，v0.1.0 检查顶层 `nodes` 字段会报“缺少 nodes”；
 - `storage.cfg` 使用 `vgname` 时，本版解析器匹配 `vg ` 会显示 `vg=not detected`。
 

@@ -1,6 +1,6 @@
 # 命令行参考
 
-[手册首页](Home.md) · [完整功能图解](Guide.md) · [菜单说明](Operations.md) · [恢复与卸载](Recovery.md)
+[手册首页](Home) · [完整功能图解](Guide) · [菜单说明](Operations) · [恢复与卸载](Recovery)
 
 以下参数接在 `pvesail` 后。每次只使用一个操作，分发器读取第一个参数。无参数会尝试进入菜单，并检查 `root`、PVE 9，同时自动修复畸形的 Deb822 软件源字段并初始化 `/var/lib/pvesail`。脚本中请按下表写全参数。
 
@@ -34,7 +34,7 @@ pvesail --diagnose-lxc "" local
 | `--apply-cpu-settings` | `root` + PVE 9 | 从 `/var/lib/pvesail/cpu-settings.json` 原子应用调频设置；由 `pvesail-cpu-settings.service` 开机调用 |
 | `--cache-package-power` | `root` + PVE 9 | 单次采样并写入 `/run/pvesail-power/package-power-cache`；由 `pvesail-package-power.service` 的 `ExecStartPre` 调用 |
 | `--watch-package-power` | `root` + PVE 9 | 每 5 秒采样并刷新功耗缓存，持续运行至停止或失败；由 `pvesail-package-power.service` 主进程调用 |
-| `--uninstall` | `root` + PVE 9（非 Web Shell） | 展示计划并要求输入 `UNINSTALL` 确认，详见[卸载步骤](Recovery.md#卸载程序) |
+| `--uninstall` | `root` + PVE 9（非 Web Shell） | 展示计划并要求输入 `UNINSTALL` 确认，详见[卸载步骤](Recovery#卸载程序) |
 
 > [!NOTE]
 > 旧参数 `--it5571-read-only-fans` 出于硬件安全考虑已永久禁用，调用后返回退出码 `2`。

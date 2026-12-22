@@ -1,6 +1,6 @@
 # 架构支持、文件布局与安全机制
 
-[手册首页](Home.md) · [完整功能图解](Guide.md) · [安装与更新](Installation.md) · [命令行参考](CLI.md) · [故障恢复](Recovery.md)
+[手册首页](Home) · [完整功能图解](Guide) · [安装与更新](Installation) · [命令行参考](CLI) · [故障恢复](Recovery)
 
 本页汇总 PVESail 的 **amd64 / arm64 架构支持矩阵**、宿主机文件与目录布局、托管 systemd 服务以及内置安全机制，便于管理员在生产或测试节点变更前进行审计与核对。
 
@@ -23,7 +23,7 @@ PVESail 同时构建并提供 `pvesail-linux-amd64` 与 `pvesail-linux-arm64`（
 | 菜单 `5` AMD P-State 模式 | 适用于 x86 AMD CPU | **禁止执行**（提示改用菜单 `6` 调整 governor/频率） |
 | 菜单 `6` CPU 工作模式 | Intel / AMD 展示 4 档 EPP 预设 + 手动 Governor + 主频限制 | 识别为 `ARM`，展示简化菜单（`2` 手动 Governor、`3` 自动推荐、`4` 主频限制、`p`/`r` 开机策略） |
 | 菜单 `7 → 8/9` LXC 镜像与诊断 | 自动优先探测 `debian-13-standard_*_amd64.tar.*` | 自动优先探测 `debian-13-standard_*_arm64.tar.*` |
-| 菜单 `7` / `8` / `9` / `10` / `12` | 完整支持 | 完整支持（注意 `8` 的已知预检限制见[存储文档](Storage.md)） |
+| 菜单 `7` / `8` / `9` / `10` / `12` | 完整支持 | 完整支持（注意 `8` 的已知预检限制见[存储文档](Storage)） |
 
 ---
 

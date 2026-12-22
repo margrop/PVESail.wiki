@@ -1,6 +1,6 @@
 # IOMMU、核显与虚拟机设备
 
-[实机图解目录](Guide.md) · [启动与内核](System.md) · [架构与安全](Architecture-and-Files.md) · [恢复指南](Recovery.md)
+[实机图解目录](Guide) · [启动与内核](System) · [架构与安全](Architecture-and-Files) · [恢复指南](Recovery)
 
 **先决定显卡由谁使用。** 整卡直通会让宿主机失去该卡的显示或转码能力。SR-IOV 则保留物理功能（PF），向来宾分配虚拟功能（VF）。下面的 Intel 流程、Intel 核显固件更新及 VM GPU/SR-IOV 分配向导（`4 → 4 → 1..3`）仅适用于 `amd64`；`arm64` 宿主机请使用通用入口 **4 → 1 → 8**（写入 `iommu.passthrough=1`，SMMU 由固件/ACPI 启用）或手动配置。变更前备好独立控制台、启动文件和 VM 配置，确认固件已启用 IOMMU，检查同组设备。
 

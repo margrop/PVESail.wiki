@@ -6,23 +6,23 @@
 
 | 我想做什么 | 从这里开始 |
 | --- | --- |
-| 对照实机截图了解 12 个主菜单入口 | [完整功能图解](Guide.md) |
-| 第一次试用、从原版迁移、离线安装或更新程序 | [构建、安装与更新](Installation.md) |
-| 查找命令参数、联网行为、环境变量和退出码 | [命令行参考](CLI.md) |
-| 按任务速查菜单路径与改动范围 | [按任务使用菜单](Operations.md) |
-| 查看 amd64/arm64 差异、文件路径、systemd 服务与安全机制 | [架构支持、文件布局与安全机制](Architecture-and-Files.md) |
-| 升级后概要消失、管理页面打不开、撤销配置或卸载 | [故障处理与恢复](Recovery.md) |
-| 查找高频问题与实机已知限制 | [常见问题（FAQ）](FAQ.md) |
+| 对照实机截图了解 12 个主菜单入口 | [完整功能图解](Guide) |
+| 第一次试用、从原版迁移、离线安装或更新程序 | [构建、安装与更新](Installation) |
+| 查找命令参数、联网行为、环境变量和退出码 | [命令行参考](CLI) |
+| 按任务速查菜单路径与改动范围 | [按任务使用菜单](Operations) |
+| 查看 amd64/arm64 差异、文件路径、systemd 服务与安全机制 | [架构支持、文件布局与安全机制](Architecture-and-Files) |
+| 升级后概要消失、管理页面打不开、撤销配置或卸载 | [故障处理与恢复](Recovery) |
+| 查找高频问题与实机已知限制 | [常见问题（FAQ）](FAQ) |
 
 ## 按功能模块查阅图解与详述
 
 | 覆盖菜单 | 功能模块 | 文档 |
 | --- | --- | --- |
-| `1`、`2`、`7`、`9`、`11` | 软件源、去订阅提示、系统维护（内核/IPv6/NTP/LXC）、网卡命名与一键设定 | [软件源、系统维护与启动](System.md) |
-| `3`、`5`、`6` | 概要页增强、温度/风扇/功耗、APC/NUT UPS、AMD P-State 与 CPU 调频 | [概要增强、UPS 与 CPU](Monitoring.md) |
-| `4` | IOMMU、Intel 整卡 VFIO / SR-IOV、VM GPU 向导、Raw Args、群晖 USB 与内置附件 | [IOMMU、核显与虚拟机设备](Passthrough.md) |
-| `8`、`12` | PVE 存储、磁盘/ZFS、Samba/NFS 共享与合并 `local-lvm` | [存储、文件共享与 local-lvm](Storage.md) |
-| `10` | 健康检查、备份与恢复、更新说明、网络诊断与完整卸载 | [完整功能图解 · 工具维护](Guide.md#工具维护) |
+| `1`、`2`、`7`、`9`、`11` | 软件源、去订阅提示、系统维护（内核/IPv6/NTP/LXC）、网卡命名与一键设定 | [软件源、系统维护与启动](System) |
+| `3`、`5`、`6` | 概要页增强、温度/风扇/功耗、APC/NUT UPS、AMD P-State 与 CPU 调频 | [概要增强、UPS 与 CPU](Monitoring) |
+| `4` | IOMMU、Intel 整卡 VFIO / SR-IOV、VM GPU 向导、Raw Args、群晖 USB 与内置附件 | [IOMMU、核显与虚拟机设备](Passthrough) |
+| `8`、`12` | PVE 存储、磁盘/ZFS、Samba/NFS 共享与合并 `local-lvm` | [存储、文件共享与 local-lvm](Storage) |
+| `10` | 健康检查、备份与恢复、更新说明、网络诊断与完整卸载 | [完整功能图解 · 工具维护](Guide#工具维护) |
 
 ## 首次操作顺序
 

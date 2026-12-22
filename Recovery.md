@@ -1,6 +1,6 @@
 # 故障处理与恢复
 
-[手册首页](Home.md) · [完整功能图解](Guide.md) · [命令参考](CLI.md) · [菜单说明](Operations.md) · [架构与安全](Architecture-and-Files.md) · [常见问题](FAQ.md)
+[手册首页](Home) · [完整功能图解](Guide) · [命令参考](CLI) · [菜单说明](Operations) · [架构与安全](Architecture-and-Files) · [常见问题](FAQ)
 
 ## 先保存现场
 

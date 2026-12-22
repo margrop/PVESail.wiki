@@ -1,6 +1,6 @@
 # 构建、安装与更新
 
-[手册首页](Home.md) · [命令参考](CLI.md) · [恢复与卸载](Recovery.md)
+[手册首页](Home) · [命令参考](CLI) · [恢复与卸载](Recovery)
 
 ## 官网安装
 
@@ -59,4 +59,4 @@ fi
 - 在可信源码目录构建后，可以用 `bash install.sh` 安装本地 target/release/pvesail，或用 `bash install.sh ./pvesail` 指定已验证的程序。安装器以 root 执行程序检查版本，请先独立核对哈希与来源。已有程序备份到 /usr/local/pvesail-previous-*。
 - 离线安装时，把 install.sh、与节点架构匹配的 pvesail-linux-amd64 或 pvesail-linux-arm64 和可信的 SHA256SUMS 放在同一目录，执行 `bash install.sh --offline`。清单需包含对应程序文件的 SHA-256。
 - 仓库根目录和离线包中的安装脚本不会下载程序、上报事件、修复软件源或自动进入菜单。菜单 10 → 3 仅显示更新说明。
-- 网络诊断、模板检查、换源、固件下载和部分恢复操作也可能联网。隔离环境中先按[命令参考](CLI.md)选择入口。
+- 网络诊断、模板检查、换源、固件下载和部分恢复操作也可能联网。隔离环境中先按[命令参考](CLI)选择入口。

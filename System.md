@@ -1,6 +1,6 @@
 # 软件源、系统维护与启动
 
-[实机图解目录](Guide.md) · [架构与安全](Architecture-and-Files.md) · [恢复指南](Recovery.md)
+[实机图解目录](Guide) · [架构与安全](Architecture-and-Files) · [恢复指南](Recovery)
 
 ## 1 换源并升级系统
 
@@ -67,4 +67,4 @@ pvesail --diagnose-lxc "" local
 
 ![一键设定的总确认框](images/expert.png)
 
-总确认后按 **1 → 2 → 3 的第 1 项 → IOMMU/VFIO 基础配置** 顺序执行，期间自动通过部分确认。主菜单简写为 `4-1-1`，但 v0.1.0 的[实际调用](https://github.com/margrop/PVESail/blob/main/src/app.rs)是 `enable_iommu`，对应 [4 → 1 → 8](Passthrough.md)，不会自动绑定整卡或启用 SR-IOV。失败时前面的步骤可能已生效。依次检查软件源与包状态、Web 服务、概要诊断和启动文件，再决定从哪一步继续。
+总确认后按 **1 → 2 → 3 的第 1 项 → IOMMU/VFIO 基础配置** 顺序执行，期间自动通过部分确认。主菜单简写为 `4-1-1`，但 v0.1.0 的[实际调用](https://github.com/margrop/PVESail/blob/main/src/app.rs)是 `enable_iommu`，对应 [4 → 1 → 8](Passthrough)，不会自动绑定整卡或启用 SR-IOV。失败时前面的步骤可能已生效。依次检查软件源与包状态、Web 服务、概要诊断和启动文件，再决定从哪一步继续。
